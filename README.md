@@ -14,24 +14,24 @@ Now lets get into this projects setup -
 - `zlib` and `OpenSSL` development libraries (`-lz -lcrypto`)
 
 On Ubuntu/Debian:
-```bash
+
 sudo apt install g++ make zlib1g-dev libssl-dev
-```
+
 
 ### Build & Test
-```bash
+
 make        # builds the ./wyag executable
 make test   # runs the test suite (tests/test_wyag.sh)
-```
+
 
 Or compile manually:
-```bash
+
 g++ -std=c++17 -O2 -o wyag src/main.cpp src/repository.cpp src/object.cpp src/index.cpp src/ignore.cpp src/commands.cpp src/utils.cpp -lz -lcrypto
-```
+
 
 ### Usage
 Run `./wyag --help` to see all available commands:
-```bash
+
 ./wyag init [path]
 ./wyag add <path>...
 ./wyag rm [--cached] [-f] [-r] <path>...
@@ -48,5 +48,5 @@ Run `./wyag --help` to see all available commands:
 ./wyag show-ref
 ./wyag rev-parse <name>
 ./wyag check-ignore <path>...
-```
+
 
